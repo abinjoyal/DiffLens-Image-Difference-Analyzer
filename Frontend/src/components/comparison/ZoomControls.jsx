@@ -1,0 +1,1 @@
+export default function ZoomControls(){return <div>Zoom controls</div>}

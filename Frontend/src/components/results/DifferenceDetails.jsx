@@ -1,0 +1,1 @@
+export default function DifferenceDetails({item}){return item?<div>{item.type} — {item.label} — {item.confidence}%</div>:null}

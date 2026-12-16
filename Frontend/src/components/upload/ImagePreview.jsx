@@ -1,0 +1,1 @@
+export default function ImagePreview({file}){return file?<img src={URL.createObjectURL(file)} alt="preview"/>:null;}

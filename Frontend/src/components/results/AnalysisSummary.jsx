@@ -1,0 +1,1 @@
+export default function AnalysisSummary({count=0}){return <div>{count} differences detected</div>}

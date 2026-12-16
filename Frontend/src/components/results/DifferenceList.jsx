@@ -1,0 +1,1 @@
+export default function DifferenceList({items=[]}){return <div>{items.map(x=><div key={x.id}>{x.label}</div>)}</div>}

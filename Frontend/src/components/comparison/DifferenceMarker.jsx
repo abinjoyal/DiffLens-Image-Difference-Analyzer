@@ -1,0 +1,1 @@
+export default function DifferenceMarker({difference,onClick}){return <button onClick={onClick} title={difference.label}>{difference.id}</button>}

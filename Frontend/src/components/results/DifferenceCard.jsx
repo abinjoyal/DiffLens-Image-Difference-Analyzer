@@ -1,0 +1,1 @@
+export default function DifferenceCard({item}){return <article><b>{item.type}</b><span>{item.label}</span></article>}

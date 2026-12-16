@@ -1,0 +1,1 @@
+export default function ComparisonViewer(){return <div>Comparison viewer component</div>}
