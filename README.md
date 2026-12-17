@@ -1,6 +1,6 @@
 # DiffLens — Image Difference Analyzer
 
-
+An AI-powered visual comparison web app that detects, verifies, and highlights object-level differences between two images.
 
 ## Concept
 
